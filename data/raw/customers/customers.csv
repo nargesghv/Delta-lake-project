@@ -1,0 +1,6 @@
+customer_id,customer_name,region,customer_status
+C001,Alice,Toronto,active
+C002,Bob,Toronto,active
+C003,Mike,Vancouver,inactive
+C004,Sara,Montreal,active
+C005,Tom,Toronto,active

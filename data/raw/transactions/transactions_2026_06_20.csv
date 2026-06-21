@@ -1,0 +1,7 @@
+transaction_id,customer_id,account_id,amount,transaction_type,transaction_time,merchant
+T1001,C001,A001,120.50,debit,2026-06-20 10:00:00,Amazon
+T1002,C002,A002,80.00,debit,2026-06-20 10:05:00,Starbucks
+T1003,C001,A001,500.00,credit,2026-06-20 10:10:00,Payroll
+T1004,C003,A003,-20.00,debit,2026-06-20 10:15:00,InvalidMerchant
+T1005,C004,A004,300.00,debit,2026-06-20 10:20:00,Costco
+T1005,C004,A004,300.00,debit,2026-06-20 10:20:00,Costco

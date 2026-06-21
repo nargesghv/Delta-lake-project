@@ -1,0 +1,3 @@
+transaction_id,customer_id,account_id,amount,transaction_type,transaction_time,merchant
+T1002,C002,A002,85.00,debit,2026-06-20 10:05:00,Starbucks Correction
+T1006,C005,A005,250.00,debit,2026-06-21 09:00:00,Walmart
